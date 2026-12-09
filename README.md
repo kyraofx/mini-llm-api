@@ -1,4 +1,4 @@
-# InquiryFlow
+# Customer Classification
 
 An AI-powered customer inquiry organizer built with Python, Streamlit, and the Groq API.
 
@@ -12,7 +12,7 @@ An AI-powered customer inquiry organizer built with Python, Streamlit, and the G
 
 ## Overview
 
-InquiryFlow was created to explore LLM API integration, automated text classification, and data processing using Python.
+Customer Classification was created to explore LLM API integration, automated text classification, and data processing using Python.
 
 The application helps businesses organize customer inquiries by automatically classifying messages, assigning priorities, and suggesting next actions. Users can upload customer data, review AI-generated results, and download the processed information.
 
@@ -59,8 +59,8 @@ The uploaded CSV file must contain the following columns:
 Clone the repository:
 
 ```bash
-git clone https://github.com/kyraofx/mini-inquiryflow.git
-cd mini-inquiryflow
+git clone https://github.com/kyraofx/mini-llm-api.git
+cd mini-llm-api
 ```
 
 Create and activate a virtual environment:

@@ -5,12 +5,12 @@ from analyzer import analyze_inquiries
 import hashlib
 
 st.set_page_config(
-    page_title="InquiryFlow",
+    page_title="Customer Classification",
     page_icon="📨",
     layout="wide"
 )
 
-st.title("📨 InquiryFlow")
+st.title("📨 Customer Classification")
 st.write("Organize customer inquiries using AI.")
 
 uploaded_file = st.file_uploader(

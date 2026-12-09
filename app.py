@@ -75,6 +75,6 @@ results_df = pd.DataFrame(results)
 print(results_df.to_string(index=False))
 
 # 9. Save results to CSV
-results_df.to_csv("/Users/kyraofx/Desktop/ai-career/inquiryflow/results.csv", index=False)
+results_df.to_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), "results.csv"), index=False)
 
 print("\nDone! Results saved to results.csv")

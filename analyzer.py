@@ -1,15 +1,17 @@
 
 import os
+from pathlib import Path
 import json
 import pandas as pd
 from dotenv import load_dotenv
 from openai import OpenAI
 
-load_dotenv()
+load_dotenv()  # .env in this folder
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")  # shared workshop/.env
 
 client = OpenAI(
-    api_key=os.environ["GROQ_API_KEY"],
-    base_url="https://api.groq.com/openai/v1"
+    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url="https://openrouter.ai/api/v1"
 )
 
 

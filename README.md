@@ -1,6 +1,6 @@
 # Customer Classification
 
-An AI-powered customer inquiry organizer built with Python, Streamlit, and the Groq API.
+An AI-powered customer inquiry organizer built with Python, Streamlit, and the OpenRouter API.
 
 *Part of [Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
@@ -31,7 +31,7 @@ The application helps businesses organize customer inquiries by automatically cl
 - Python
 - Streamlit
 - pandas
-- Groq API
+- OpenRouter API
 - GPT-OSS-20B
 - HTTP and JSON
 
@@ -39,7 +39,7 @@ The application helps businesses organize customer inquiries by automatically cl
 
 1. The user uploads a CSV file containing customer inquiries.
 2. Python reads and processes the data using pandas.
-3. Customer messages are sent to the LLM through the Groq API.
+3. Customer messages are sent to the LLM through the OpenRouter API.
 4. The model generates a category, priority, and suggested action.
 5. The processed results are displayed in the Streamlit interface.
 6. The user downloads the organized data as a CSV file.
@@ -76,10 +76,10 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Create a `.env` file containing your Groq API key:
+Create a `.env` file containing your OpenRouter API key:
 
 ```env
-GROQ_API_KEY=your_api_key
+OPENROUTER_API_KEY=your_api_key
 ```
 
 Run the application:

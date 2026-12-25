@@ -54,6 +54,17 @@ The uploaded CSV file must contain the following columns:
 | `customer` | Customer name |
 | `message` | Customer inquiry or message |
 
+## Project Structure
+
+- `web_app.py` — Streamlit interface for uploading and classifying inquiries
+- `analyzer.py` — Sends each inquiry to the LLM and collects the results
+- `app.py` — Command-line version that classifies `inquiries.csv`
+- `inquiries.csv`, `inquiries2.csv`, `invalid_inquiries.csv` — Sample input files
+- `results.csv` — Example output
+- `requirements.txt` — Project dependencies
+- `.env.example` — Environment configuration template
+- `.gitignore` — Excluded local and sensitive files
+
 ## How to Run
 
 Clone the repository:
@@ -76,11 +87,17 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Create a `.env` file containing your OpenRouter API key:
+Copy `.env.example` to `.env` and add your OpenRouter API key:
+
+```bash
+cp .env.example .env
+```
 
 ```env
 OPENROUTER_API_KEY=your_api_key
 ```
+
+The app reads `.env` in this folder first, then a shared `.env` one folder up (`workshop/.env`). Never commit `.env`; `.gitignore` keeps it out of Git.
 
 Run the application:
 
